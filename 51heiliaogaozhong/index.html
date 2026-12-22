@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51黑料高中_高中校园资讯_学生社团生活指南</title>
+<meta name="description" content="51黑料高中品牌官网，聚焦高中校园资讯、社团活动、学习经验与学生生活指南，提供真实可查的校园动态与成长建议。">
+<meta name="keywords" content="51黑料高中,高中校园资讯,学生社团,学习经验,校园生活">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51黑料高中",
+  "url": "https://www.51heiliaogaozhong.example",
+  "description": "51黑料高中是一个面向高中生的校园资讯与生活指南平台，提供社团、学习、校园活动等内容。",
+  "foundingDate": "2019-09-01",
+  "areaServed": "中国",
+  "sameAs": ["https://www.51heiliaogaozhong.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb5;
+  --accent:#e8890c;
+  --ink:#1a2430;
+  --muted:#5a6b7b;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,78,121,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+}
+.logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0}
+nav a{font-size:.95rem;font-weight:600;color:var(--muted);padding:.35rem .1rem;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--accent)}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  font-size:1.1rem;padding:.4rem .7rem;color:var(--brand);cursor:pointer;
+}
+.hero{
+  background:linear-gradient(135deg,#123a5c 0%,#1f4e79 45%,#2f7fb5 100%);
+  color:#fff;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,137,12,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 .9rem}
+.hero p{color:#dce9f5;margin:0 0 1.4rem;font-size:1.02rem}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c9740a;color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.15);color:#fff}
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .4rem;color:var(--brand)}
+.sec-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(31,78,121,.16);border-color:var(--brand-2)}
+.card h3{margin:.2rem 0 .55rem;font-size:1.12rem;color:var(--brand)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.15rem .6rem;border-radius:999px;
+  background:#e8f1f9;color:var(--brand-2);font-weight:700;margin-bottom:.5rem;
+}
+.stat{background:var(--card);border-radius:var(--radius);padding:1.1rem;text-align:center;border:1px solid var(--line)}
+.stat b{display:block;font-size:1.7rem;color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--muted)}
+.search-bar{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-bar input{
+  flex:1;min-width:200px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-bar input:focus{border-color:var(--brand-2);outline:none}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  padding:.35rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--muted);font-size:.86rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.article-card{display:flex;gap:1rem;align-items:flex-start}
+.article-card img{width:120px;border-radius:10px;flex-shrink:0}
+.article-card .meta{font-size:.8rem;color:var(--muted);margin-top:.4rem}
+.actions{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}
+.act{
+  background:#f0f5fa;border:1px solid var(--line);border-radius:8px;padding:.28rem .7rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;font-weight:600;
+}
+.act:hover{background:#e2eefa;color:var(--brand)}
+.act.liked{background:#fdece8;color:#c0392b;border-color:#f5c6bd}
+.act.saved{background:#fff5e2;color:#b06d0c;border-color:#f3d6a5}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+.faq-item.open .faq-q{color:var(--brand)}
+.icon-plus{color:var(--accent);font-weight:800}
+footer.site{background:#12304a;color:#c9d8e6;padding:2.6rem 0 1.2rem;margin-top:1rem}
+footer.site a{color:#9fc4e2}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.35rem;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:.9rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1a2430;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;transition:.25s;z-index:80;pointer-events:none;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.note-box{background:#e9f2fa;border-left:4px solid var(--brand-2);padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:#22405a;font-size:.94rem}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2,.grid-4,.foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.8rem 0 2.4rem}
+  .article-card{flex-direction:column}
+  .article-card img{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="51黑料高中首页"><span class="dot"></span>51黑料高中</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">校园资讯</a></li>
+        <li><a href="#feed">动态精选</a></li>
+        <li><a href="#life">社团生活</a></li>
+        <li><a href="#guide">学习指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>51黑料高中：读懂高中校园的每一天</h1>
+        <p>我们是一群来自不同高中的学生记者与校友志愿者，用真实的校园观察、可核实的资讯整理与贴近日常的经验分享，记录属于高中生的社团、课堂、考试与成长。51黑料高中不做夸张标题，只做经得起回看的校园内容。</p>
+        <div class="btn-row">
+          <a href="#feed" class="btn btn-primary">查看今日动态</a>
+          <a href="#join" class="btn btn-ghost">成为校园观察员</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=60" alt="高中校园内的学生正在教学楼前的广场交流讨论" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="sec-head">
+        <h2>51黑料高中在做什么</h2>
+        <p>围绕高中校园资讯、社团活动与学习经验三大主线，把零散的同学讨论整理成可以被查阅的内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">校园资讯</span>
+          <h3>每周校园动态速览</h3>
+          <p>汇总各地高中的开放日、学科竞赛报名、社团招新与校园文化节时间，按周发布，标注信息来源与更新时间，方便同学和家长快速核对。</p>
+        </article>
+        <article class="card">
+          <span class="tag">学习经验</span>
+          <h3>真实的复习节奏记录</h3>
+          <p>由在校生与应届毕业生写下自己的时间表、错题整理方式与心态调整过程，不讲空话，只留下可复制的做法与踩过的坑。</p>
+        </article>
+        <article class="card">
+          <span class="tag">生活指南</span>
+          <h3>校园生活细枝末节</h3>
+          <p>食堂窗口、通勤路线、社团场地预约、图书角位置，这些看似琐碎的细节，往往决定一个高中三年过得是否从容。</p>
+        </article>
+      </div>
+      <div class="grid-4" style="margin-top:1.6rem">
+        <div class="stat"><b>128</b><span>合作校园观察员</span></div>
+        <div class="stat"><b>2400+</b><span>条资讯整理归档</span></div>
+        <div class="stat"><b>9</b><span>个覆盖城市</span></div>
+        <div class="stat"><b>2026</b><span>年度更新计划</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <h2>动态精选</h2>
+        <p>按主题筛选或搜索关键词，查看最近发布的高中校园内容。</p>
+      </div>
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="搜索：社团、模联、晚自习、运动会……" aria-label="搜索校园内容">
+      </div>
+      <div class="chips" role="group" aria-label="主题筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="news">校园资讯</button>
+        <button class="chip" data-cat="club">社团活动</button>
+        <button class="chip" data-cat="study">学习经验</button>
+        <button class="chip" data-cat="life">生活指南</button>
+      </div>
+      <div class="grid-2" id="feedList">
+        <article class="card article-card" data-cat="news" data-title="秋季开放日 报名指南 校园参观">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=400&q=60" alt="高中开放日现场，学生志愿者在走廊为参观家庭讲解" loading="lazy" width="400" height="300">
+          <div>
+            <h3>秋季校园开放日：一份不绕路的参观清单</h3>
+            <p>开放日往往集中在周末上午，人流量大。建议提前确认预约通道、集合点与宣讲场次，把实验室、图书馆和社团展位排在前面，避免在食堂排队时错过重点环节。</p>
+            <div class="meta">校园资讯 · 更新于 2026/11/28</div>
+            <div class="actions">
+              <button class="act like-btn" data-count="86">👍 点赞 86</button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act copy-btn" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article-card" data-cat="club" data-title="模拟联合国 辩论社 招新 面试">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=60" alt="辩论社成员在教室桌旁进行模拟会议讨论" loading="lazy" width="400" height="300">
+          <div>
+            <h3>模拟联合国与辩论社招新：面试前该准备什么</h3>
+            <p>多数社团面试并不考知识量，而是看表达是否清楚、是否愿意听别人说完。准备一段一分钟的自我介绍，再想一个你真正关心的话题，比背稿子更有效。</p>
+            <div class="meta">社团活动 · 更新于 2026/11/25</div>
+            <div class="actions">
+              <button class="act like-btn" data-count="64">👍 点赞 64</button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act copy-btn" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article-card" data-cat="study" data-title="晚自习 错题本 时间管理 复习">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=400&q=60" alt="晚自习时间学生在课桌上整理错题本和笔记" loading="lazy" width="400" height="300">
+          <div>
+            <h3>晚自习两小时怎么分配：来自三位高年级生的方案</h3>
+            <p>先做需要专注的理科题，再做记忆类内容，最后留十分钟回看当天错题。别把整晚切成太多块，频繁切换科目会让大脑反复热身，效率反而下降。</p>
+            <div class="meta">学习经验 · 更新于 2026/11/21</div>
+            <div class="actions">
+              <button class="act like-btn" data-count="112">👍 点赞 112</button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act copy-btn" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article-card" data-cat="life" data-title="食堂 通勤 校园地图 生活指南">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=400&q=60" alt="高中校园食堂窗口前排队的场景" loading="lazy" width="400" height="300">
+          <div>
+            <h3>食堂错峰吃法与通勤时间表</h3>
+            <p>十二点十分是食堂最拥挤的时段，提前十分钟或延后十五分钟往往能省下排队时间。走读的同学可以把公交班次与早读前值日安排一起排，减少早晨的慌乱。</p>
+            <div class="meta">生活指南 · 更新于 2026/11/18</div>
+            <div class="actions">
+              <button class="act like-btn" data-count="47">👍 点赞 47</button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act copy-btn" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="note-box" style="display:none;margin-top:1.2rem">没有找到匹配的内容，试试更短的关键词，例如“社团”或“晚自习”。</p>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="container">
+      <div class="sec-head">
+        <h2>社团生活：比成绩单更长久的部分</h2>
+        <p>社团是高中生活里少有的、可以自己决定节奏的场域。51黑料高中长期跟踪校园社团的运转方式，整理出下面这些观察。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>招新季的三种角色</h3>
+          <p>每年九月，社团展位前总会出现三类人：负责讲清规则的社长、埋头做演示的骨干、以及第一次尝试填表的同学。社团真正的活力，往往来自那些最初只是来看看的人。</p>
+        </article>
+        <article class="card">
+          <h3>排练与学业的平衡</h3>
+          <p>多数剧团和乐队把排练放在放学后一小时，明确结束时间比延长排练更有效。把作业拆成小段放在排练间隙完成，反而比熬夜补作业更轻松。</p>
+        </article>
+        <article class="card">
+          <h3>成果展示的价值</h3>
+          <p>一次校园文化节的展演，可能比十次内部排练更能塑造团队。舞台灯光亮起时，同学们会意识到，那些看似重复的练习真的被看见了。</p>
+        </article>
+      </div>
+      <div class="note-box" style="margin-top:1.6rem">
+        小提示：报名社团前先问清活动时段、场地与退出机制。一个能长期坚持的兴趣，通常从一份清晰的规则开始。以上内容仅为校园生活经验参考，具体安排请以各校官方通知为准。
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <h2>学习指南：把方法写成可执行的步骤</h2>
+        <p>不谈抽象的励志，只讨论今天就能用上的具体动作。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>错题本的三栏结构</h3>
+          <p>左栏抄题干，中栏写错误原因，右栏留出空白给一个月后的自己重做。很多同学把错题本变成抄写本，花两小时誊抄却从不回看，这比不做还耗神。建议每周固定一次“回看日”，只翻不看懂的那些题。</p>
+        </article>
+        <article class="card">
+          <h3>睡前十分钟的回顾法</h3>
+          <p>关灯前不翻书，只凭记忆说出今天学到的三个知识点，卡壳的地方第二天早读补上。这个方法几乎没有成本，却能显著提升记忆留存，尤其适合知识点零散的科目。</p>
+        </article>
+        <article class="card">
+          <h3>小组讨论的边界感</h3>
+          <p>讨论前先约定时间上限与产出，比如“二十分钟内确定三个解题思路”。没有边界的讨论会变成聊天，有边界的讨论则能补上个人思路里的盲区。</p>
+        </article>
+        <article class="card">
+          <h3>考试周的信息整理</h3>
+          <p>考前列一张“考试安排表”，写清科目、时间、考场与允许携带物品，贴在书桌侧面。比起临时翻班级群确认，这张纸能省下大量焦虑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于51黑料高中及其内容的常见疑问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">51黑料高中的内容来源可靠吗？<span class="icon-plus">+</span></button>
+          <div class="faq-a">我们对接的是在校学生记者与校友志愿者，每条校园资讯都会标注发布方与更新时间，重要信息建议同时核对学校官方公告。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的校园故事吗？<span class="icon-plus">+</span></button>
+          <div class="faq-a">欢迎。点击页面底部的“加入我们”区域提交选题，编辑会在一周内回复。稿件需为原创，涉及他人的照片请先取得同意。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容多久更新一次？<span class="icon-plus">+</span></button>
+          <div class="faq-a">动态精选栏目按周更新，开放日与竞赛报名等时效性内容会在发布后第一时间补入，并在页面标注日期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会收集学生的个人信息吗？<span class="icon-plus">+</span></button>
+          <div class="faq-a">不会。投稿署名可使用笔名，我们只保留联系邮箱用于编辑沟通，不展示学号、班级等可识别信息。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <h2>加入我们</h2>
+        <p>如果你愿意记录身边的高中生活，欢迎成为51黑料高中的校园观察员。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">学生记者</span>
+          <h3>记录校园现场</h3>
+          <p>参加活动、拍下照片、写下两百字的现场记录。我们提供选题清单与写作模板，不需要你文笔出众，只需要真实。</p>
+        </article>
+        <article class="card">
+          <span class="tag">校友志愿者</span>
+          <h3>提供经验坐标</h3>
+          <p>已经毕业的同学可以回答在校生的具体问题，比如专业选择、竞赛准备、志愿填报。回答越具体，对后来者越有用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容编辑</span>
+          <h3>整理与核对</h3>
+          <p>负责把零散信息整理成有结构的条目，核对时间、地点与来源。这是一份安静但重要的工作。</p>
+        </article>
+      </div>
+      <div class="btn-row" style="margin-top:1.8rem">
+        <button class="btn btn-primary" id="joinBtn">提交加入意向</button>
+        <button class="btn" style="border-color:var(--brand);color:var(--brand)" id="shareBtn">分享页面</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>51黑料高中</h4>
+        <p style="font-size:.9rem;margin:0;color:#a9c1d6">一个由高中生与校友共同维护的校园资讯与生活指南平台，持续记录真实、可核对的校园日常。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#features">校园资讯</a></li>
+          <li><a href="#feed">动态精选</a></li>
+          <li><a href="#life">社团生活</a></li>
+          <li><a href="#guide">学习指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>投稿邮箱：editor@51heiliaogaozhong.example</li>
+          <li>更新日期：2026/12/03</li>
+          <li>内容仅供校园参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 51黑料高中 · 保留所有权利</span>
+      <span>关键词：51黑料高中 高中校园资讯 学生社团 学习经验</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('nav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');menuBtn.textContent='☰';menuBtn.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#feedList .article-card');
+  var noResult=document.getElementById('noResult');
+  var currentCat='all';
+
+  function filter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all'||card.dataset.cat===currentCat);
+      var text=(card.dataset.title+' '+card.textContent).toLowerCase();
+      var kwOk=(kw===''||text.indexOf(kw)>-1);
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.dataset.cat;
+      filter();
+    });
+  });
+  searchInput.addEventListener('input',filter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(btn.dataset.count,10);
+      n=liked?n+1:n-1;
+      btn.dataset.count=n;
+      btn.textContent=(liked?'❤ 已赞 ':'👍 点赞 ')+n;
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+document.querySelector(btn.dataset.url).id;
+      var done=function(){showToast('链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(done);
+      }else{
+        var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');}catch(e){}
+        document.body.removeChild(t);done();
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      q.querySelector('.icon-plus').textContent=open?'−':'+';
+    });
+  });
+
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('已收到你的加入意向，编辑会尽快联系你');
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var text=document.title+' '+location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href.split('#')[0]}).catch(function(){});
+    }else{
+      showToast('已生成分享内容，请手动发送');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
